@@ -4,7 +4,8 @@
    
 (a) Diese Turnierordnung regelt den Spielbetrieb der SG NARVA Berlin e.V. Abt. Schach. Sie gilt, sofern die jeweilige Ausschreibung nichts anderes vorsieht, für alle von der SG NARVA Berlin e.V. Abt. Schach veranstalteten Turniere, mit Ausnahme des Weihnachtsblitzturniers im Rahmen der Jahresabschlussfeier.\
 (b) Für die Turniere ist der Spielleiter der Abteilung Schach hauptverantwortlich. Sofern die Ausschreibung nichts anderes regelt, fungiert der Spielleiter der Abteilung Schach als Turnierleiter. Für einzelne Turniere der Blitz- und Schnellschachserie können andere Turnierleiter eingesetzt werden.\
-(c) Es gelten die aktuellen FIDE-Regeln, sofern nicht die Ausschreibung oder diese Turnierordnung etwas anderes vorsieht. Richtlinie III findet keine Anwendung.
+(c) Es gelten die aktuellen FIDE-Regeln mit den in dieser Turnierordnung sowie ggf. in der jeweiligen Ausschreibung definierten Ausnahmen. Richtlinie III findet keine Anwendung.\
+(d) Abweichende Festlegungen in der Ausschreibung des jeweiligen Turniers haben grundsätzlich Vorrang vor den Regelungen dieser Turnierordnung.
 
 **2. Abteilungsturniere**
 
@@ -18,7 +19,9 @@
 
 Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie ausgetragen. Abteilungsmeisterschaft und Abteilungspokal verstehen sich jeweils als ein Turnier, welches das ganze Jahr andauert.\
 (d) Die Siegerehrungen der Abteilungsturniere finden im Rahmen der Jahresabschlussfeier statt.\
-(e) Ein begonnenes Turnier darf in der Regel auch beendet werden, wenn die Voraussetzungen für die Teilnahme, z.B. durch Austritt aus dem Verein, nicht mehr erfüllt sind. Teilnehmer, die zum Zeitpunkt der Siegerehrung keine Mitglieder der SG NARVA e.V. sind, zählen als Gäste und können daher nur einen Gästepreis erhalten, sofern die Ausschreibung einen solchen vorsieht.
+(e) Ein begonnenes Turnier darf in der Regel auch beendet werden, wenn die Voraussetzungen für die Teilnahme, z.B. durch Austritt aus dem Verein, nicht mehr erfüllt sind. Teilnehmer, die zum Zeitpunkt der Siegerehrung keine Mitglieder der SG NARVA e.V. sind, zählen als Gäste und können daher nur einen Gästepreis erhalten, sofern die Ausschreibung einen solchen vorsieht.\
+(f) In begründeten Fällen kann die Turnierleitung nach billigem Ermessen einzelnen Spielern - auch Mitgliedern - die Zulassung zu Turnieren verweigern, insbesondere wenn Spieler bei bisherigen Teilnahmen wiederholt kampflos verloren, Turniere nicht ordnungsgemäß beendet oder anderweitig den reibungslosen Ablauf der Turniere gestört haben.
+
 
 **3. Spielbeginn**
 
@@ -27,7 +30,7 @@ Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie au
 
 **4. Turnierschach allgemein**
 
-(a) Dieser Abschnitt gilt für alle Turniere, die nach den Turnierregeln der FIDE ausgetragen werden. Dies betrifft im Regelfall Abteilungsmeisterschaft und Pokal.\
+(a) Dieser Abschnitt gilt für alle Abteilungsturniere, die nach den Turnierregeln der FIDE ausgetragen werden. Dies betrifft im Regelfall Abteilungsmeisterschaft und Pokal.\
 (b) Die Wartezeit beträgt 30 Minuten.\
 (c) Die Bedenkzeit je Spieler beträgt 90 Minuten zuzüglich einer einmaligen Zeitgutschrift über 30 Minuten nach dem 40. Zug.\
 (d) Die Spieler melden die Ergebnisse selbständig der Turnierleitung.\
@@ -39,22 +42,25 @@ Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie au
 
 (a) Wenn für ein Turnier Spielverlegungen zulässig sind, können abweichende Spielorte und Spieltermine von den Spielern selbständig vereinbart werden. Gegebenenfalls wird der Kontakt über die Turnierleitung hergestellt.\
 (b) Grundsätzlich soll nach Möglichkeit vorgespielt werden, ein Nachspielen bedarf der Zustimmung der Turnierleitung. Hiervon sind Turniere ausgenommen, die als Rundenturnier (Liga-System/Round Robin) ausgetragen werden. In diesem Fall ist auch ein Nachspielen immer möglich.\
-(c) Die Spieler informieren die Turnierleitung selbständig über Verlegungen und holen ggf. die Zustimmung ein (beim Nachspielen). Die Turnierleitung ist nicht zum Nachfragen verpflichtet, sondern kann eine Partie, die nicht zustande kommt, für einen oder beide Spieler als kampflose Niederlage werten.\
+(c) Die Spieler informieren die Turnierleitung selbständig über Verlegungen und holen ggf. die Zustimmung ein (beim Nachspielen). Die Turnierleitung ist nicht zum Nachfragen verpflichtet. Sie kann einen Ausweichtermin festlegen oder die Partie für einen oder beide Spieler als kampflose Niederlage werten.\
 (d) Nachholpartien müssen vor dem regulären Termin der nächsten Runde gespielt werden. Um den reibungslosen Ablauf nicht zu gefährden, genehmigt die Turnierleitung ein späteres Nachspielen nur in seltenen, begründeten Ausnahmefällen.\
 (e) Die sich aus der Auslosung der Abteilungsmeisterschaft, anderer Turniere der SG NARVA sowie der Berliner Feierabendliga ergebenden Ansetzungen haben grundsätzlich Vorrang vor von den festgelegten Terminen abweichenden Vereinbarungen.
 
 **6. Abteilungsmeisterschaft**
 
 (a) Die Abteilungsmeisterschaft wird je nach Teilnehmerzahl im Schweizer System (7 Runden) oder als (ggf. doppelrundiges) Rundenturnier in einer oder mehreren Gruppen ausgetragen.\
-(b) Teilnahmeberechtigt sind alle Mitglieder der Abteilung Schach der SG NARVA Berlin e.V. Gäste können zugelassen werden, wenn dadurch eine günstige Teilnehmerzahl erreicht wird. Von der Preisvergabe sind sie in jedem Fall ausgeschlossen.\
-(c) Spielverlegungen sind zulässig. Falls im Schweizer System gespielt wird, gelten noch nicht gespielte Partien, bei denen ein Nachspielen genehmigt wurde, für die Auslosung der folgenden Runde als remis.
+(b) Teilnahmeberechtigt sind grundsätzlich alle Mitglieder der Abteilung Schach der SG NARVA Berlin e.V.\
+(c) Gäste können zugelassen werden, wenn dadurch eine günstige Teilnehmerzahl erreicht wird. Von der Preisvergabe sind sie in jedem Fall ausgeschlossen.\
+(d) Spielverlegungen sind zulässig. Falls im Schweizer System gespielt wird, gelten noch nicht gespielte Partien, bei denen ein Nachspielen genehmigt wurde, für die Auslosung der folgenden Runde als remis.
 
 **7. Abteilungspokal**
 
-(a) Der Pokalwettbewerb wird im K.O.-System gespielt. Es wird von Hand ausgelost.\
-(b) Teilnahmeberechtigt sind alle Mitglieder der Abteilung Schach der SG NARVA Berlin e.V., die das 14. Lebensjahr vollendet haben. Bei jüngeren Mitgliedern entscheidet der Jugendwart über eine Teilnahme. Gäste sind nicht teilnahmeberechtigt.\
-(c) Spielverlegungen sind zulässig.\
-(d) Freilose werden bevorzugt den Spielern zugelost, die im laufenden Turnier noch kein Freilos hatten.
+(a) Der Pokalwettbewerb wird im K.o.-System, im Doppel-K.o.-System oder einem vergleichbaren System gespielt. Den genauen Modus regelt die Ausschreibung.\
+(b) Sofern nicht vollständig von Hand ausgelost wird, wird zumindest die Startrangliste zufällig bestimmt.\
+(c) Teilnahmeberechtigt sind grundsätzlich alle Mitglieder der Abteilung Schach der SG NARVA Berlin e.V., die das 14. Lebensjahr vollendet haben. Bei jüngeren Mitgliedern entscheidet der Jugendwart über eine Teilnahme.\
+(d) Gäste sind nicht teilnahmeberechtigt.\
+(e) Spielverlegungen sind zulässig.\
+(f) Freilose werden bevorzugt den Spielern zugelost, die im laufenden Turnier noch kein Freilos hatten.
 
 **8. Blitz- und Schnellschach allgemein**
 
@@ -82,4 +88,4 @@ Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie au
 
 **12. Schlussbestimmungen**
 
-Diese Turnierordnung wurde am 5. Dezember 2019 vom Vorstand der SG NARVA e.V. Abt. Schach beschlossen und tritt am 1. Januar 2020 in Kraft.
+Diese Turnierordnung wurde am 5. Dezember 2019 vom Vorstand der SG NARVA e.V. Abt. Schach beschlossen, zuletzt am 21. April 2026 geändert und tritt in dieser Fassung am 1. Januar 2027 in Kraft.
