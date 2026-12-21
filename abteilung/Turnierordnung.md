@@ -30,9 +30,9 @@ Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie au
 
 **4. Turnierschach allgemein**
 
-(a) Dieser Abschnitt gilt für alle Abteilungsturniere, die nach den Turnierregeln der FIDE ausgetragen werden. Dies betrifft im Regelfall Abteilungsmeisterschaft und Pokal.\
+(a) Dieser Abschnitt gilt für alle Abteilungsturniere, die nach den Turnierschachregeln der FIDE ausgetragen werden. Dies betrifft im Regelfall Abteilungsmeisterschaft und Pokal.\
 (b) Die Wartezeit beträgt 30 Minuten.\
-(c) Die Bedenkzeit je Spieler beträgt 90 Minuten zuzüglich einer einmaligen Zeitgutschrift über 30 Minuten nach dem 40. Zug.\
+(c) Die Bedenkzeit je Spieler beträgt 90 Minuten zuzüglich 30 Sekunden pro Zug.\
 (d) Die Spieler melden die Ergebnisse selbständig der Turnierleitung.\
 (e) Kann ein Spieler an einem Termin nicht spielen, so ist dies der Turnierleitung und sofern möglich auch dem Gegner rechtzeitig mitzuteilen. Eine Begründung muss nicht angegeben werden.\
 (f) Kommen Partien nicht zustande, so verliert der Verursacher kampflos.\
@@ -88,4 +88,4 @@ Dabei werden Blitzmeisterschaft und Schnellschach-Grand-Prix als Turnierserie au
 
 **12. Schlussbestimmungen**
 
-Diese Turnierordnung wurde am 5. Dezember 2019 vom Vorstand der SG NARVA e.V. Abt. Schach beschlossen, zuletzt am 21. April 2026 geändert und tritt in dieser Fassung am 1. Januar 2027 in Kraft.
+Diese Turnierordnung wurde am 5. Dezember 2019 vom Vorstand der SG NARVA e.V. Abt. Schach beschlossen, zuletzt am 21. Dezember 2026 geändert und tritt in dieser Fassung am 1. Januar 2027 in Kraft.
