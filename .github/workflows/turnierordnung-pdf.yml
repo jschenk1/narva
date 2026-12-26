@@ -1,0 +1,43 @@
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "abteilung/Turnierordnung.md"
+      - ".github/workflows/pdf.yml"
+
+  workflow_dispatch:
+
+jobs:
+  generate-pdf:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Pandoc and LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            pandoc \
+            texlive-xetex \
+            texlive-latex-extra \
+            texlive-lang-german
+
+      - name: Generate PDF
+        run: |
+          mkdir -p dist
+
+          pandoc abteilung/Turnierordnung.md \
+            -o dist/Turnierordnung.pdf \
+            --pdf-engine=xelatex \
+            -V lang=de-DE \
+            -V geometry:margin=2.5cm \
+            -V fontsize=11pt
+
+      - name: Upload PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: Turnierordnung
+          path: dist/Turnierordnung.pdf
