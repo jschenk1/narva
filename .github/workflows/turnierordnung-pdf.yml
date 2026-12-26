@@ -48,6 +48,14 @@ jobs:
       - name: Generate index
         run: |
           echo '<a href="Turnierordnung.pdf">Turnierordnung herunterladen</a>' > dist/index.html
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
           
       - name: Upload PDF
         uses: actions/upload-artifact@v4
