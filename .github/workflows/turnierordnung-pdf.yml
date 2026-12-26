@@ -57,13 +57,6 @@ jobs:
         with:
           path: dist
           
-      - name: Upload PDF
-        uses: actions/upload-artifact@v4
-        with:
-          name: Turnierordnung
-          path: dist/Turnierordnung.pdf
-          archive: false
-
   deploy:
     environment:
       name: github-pages
