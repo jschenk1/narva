@@ -8,6 +8,15 @@ on:
 
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
   generate-pdf:
     runs-on: ubuntu-latest
@@ -36,8 +45,26 @@ jobs:
             -V geometry:margin=2.5cm \
             -V fontsize=11pt
 
+      - name: Generate index
+        run: |
+          echo '<a href="Turnierordnung.pdf">Turnierordnung herunterladen</a>' > dist/index.html
+          
       - name: Upload PDF
         uses: actions/upload-artifact@v4
         with:
           name: Turnierordnung
           path: dist/Turnierordnung.pdf
+          archive: false
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+    needs: generate-pdf
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
