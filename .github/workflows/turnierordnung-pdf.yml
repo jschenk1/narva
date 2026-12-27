@@ -21,30 +21,28 @@ jobs:
   generate-pdf:
     runs-on: ubuntu-latest
 
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+    container:
+      image: pandoc/latex-ubuntu:3.14
 
-      - name: Install Pandoc and LaTeX
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            pandoc \
-            texlive-xetex \
-            texlive-latex-extra \
-            texlive-lang-german
+    steps:
+      - uses: actions/checkout@v4
 
       - name: Generate PDF
         run: |
           mkdir -p dist
 
-          pandoc abteilung/Turnierordnung.md \
-            -o dist/Turnierordnung.pdf \
+          pandoc abteilung/turnierordnung.md \
+            -o dist/turnierordnung.pdf \
             --pdf-engine=xelatex \
             -V lang=de-DE \
             -V geometry:margin=2.5cm \
             -V fontsize=11pt
 
+  prepare-pages:
+    runs-on: ubuntu-latest
+    needs: generate-pdf
+
+    steps:
       - name: Generate index
         run: |
           echo '<a href="Turnierordnung.pdf">Turnierordnung herunterladen</a>' > dist/index.html
@@ -63,7 +61,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     runs-on: ubuntu-latest
-    needs: generate-pdf
+    needs: prepare-pages
 
     steps:
       - name: Deploy to GitHub Pages
