@@ -31,8 +31,8 @@ jobs:
         run: |
           mkdir -p dist
 
-          pandoc abteilung/turnierordnung.md \
-            -o dist/turnierordnung.pdf \
+          pandoc abteilung/Turnierordnung.md \
+            -o dist/Turnierordnung.pdf \
             --pdf-engine=xelatex \
             -V lang=de-DE \
             -V geometry:margin=2.5cm \
