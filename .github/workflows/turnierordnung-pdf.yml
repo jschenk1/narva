@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  generate-pdf:
+  build:
     runs-on: ubuntu-latest
 
     container:
@@ -38,11 +38,6 @@ jobs:
             -V geometry:margin=2.5cm \
             -V fontsize=11pt
 
-  prepare-pages:
-    runs-on: ubuntu-latest
-    needs: generate-pdf
-
-    steps:
       - name: Generate index
         run: |
           echo '<a href="Turnierordnung.pdf">Turnierordnung herunterladen</a>' > dist/index.html
@@ -61,7 +56,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     runs-on: ubuntu-latest
-    needs: prepare-pages
+    needs: build
 
     steps:
       - name: Deploy to GitHub Pages
