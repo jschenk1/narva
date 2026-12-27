@@ -4,7 +4,7 @@ on:
       - master
     paths:
       - "abteilung/Turnierordnung.md"
-      - ".github/workflows/pdf.yml"
+      - ".github/workflows/turnierordnung-pdf.yml"
 
   workflow_dispatch:
 
